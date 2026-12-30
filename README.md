@@ -75,10 +75,10 @@ Everything profiled for undocsend is published on APIs.io rather than in this re
 ### APIs (5)
 
 - [undocsend MCP Server](https://apis.io/apis/undocsend-com/undocsend-mcp-server/) — Remote MCP server for reading and changing an undocsend workspace (rooms, documents, share links, visitor activity), authorised with OAuth 2.1 where a…
-- [undocsend Discovery API](https://apis.io/apis/undocsend-com/undocsend-com-discovery-api/) — Documents agents and registries read to find the MCP servers.
-- [undocsend Site API](https://apis.io/apis/undocsend-com/undocsend-com-site-api/) — llms.txt and the markdown versions of the site.
 - [undocsend Status API](https://apis.io/apis/undocsend-com/undocsend-com-status-api/) — Health, and the error shape for /api paths.
 - [undocsend Webhooks API](https://apis.io/apis/undocsend-com/undocsend-com-webhooks-api/) — Outbound, signed POSTs to an endpoint a workspace owner or admin registers. Each event is tried up to 6 times: at once, then after 1, 4, 16, 64 and 256…
+- [undocsend Discovery API](https://apis.io/apis/undocsend-com/undocsend-com-discovery-api/) — Documents agents and registries read to find the MCP servers.
+- [undocsend Site API](https://apis.io/apis/undocsend-com/undocsend-com-site-api/) — llms.txt and the markdown versions of the site.
 
 ### Published properties
 
@@ -167,23 +167,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 70.1** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 65.6** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 66.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 61.4 |
-| Developer ergonomics | 59.8 |
-| Access clarity | 59.1 |
+| Contract quality | 69.3 |
+| Contract governance | 35.6 |
+| Operational transparency | 64.3 |
+| Developer ergonomics | 55.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 54.2** — agent-ready (gated down from agent-native)
+**Agent readiness 49.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
